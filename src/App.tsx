@@ -93,17 +93,18 @@ function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <span className="brand-mark"><Icon name="check" size={20} /></span>
-          <span>CIN <b>/</b> LLPIN <span>Checker</span></span>
+          <img className="brand-logo" src="/filesure-logo.png" alt="FileSure" />
+          <span className="brand-divider" aria-hidden="true" />
+          <span className="brand-product">CIN &amp; LLPIN <span>Checker</span></span>
         </div>
         <div className="privacy-badge"><span className="privacy-dot" />Browser-only processing</div>
       </header>
 
       <main className="workspace">
         <section className="intro">
-          <p className="eyebrow">IDENTITY VALIDATION</p>
-          <h1>Check corporate identifiers</h1>
-          <p>Validate CIN and LLPIN formats instantly. Your data never leaves this browser.</p>
+          <p className="eyebrow">FILESURE TOOLKIT <span>·</span> CORPORATE IDENTIFIERS</p>
+          <h1>CIN &amp; LLPIN checker</h1>
+          <p>Validate identifier formats in seconds. Your data stays in this browser.</p>
         </section>
 
         <section className="checker-card">
@@ -168,6 +169,10 @@ function App() {
           </section>
         </>}
       </main>
+      <footer className="site-footer">
+        <span>A FileSure utility</span>
+        <span>Format validation only · Not confirmation of legal status</span>
+      </footer>
     </div>
   );
 }
